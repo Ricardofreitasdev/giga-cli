@@ -1,0 +1,29 @@
+{
+  "name": "giga-cli",
+  "version": "0.1.0",
+  "description": "CLI leve para traduzir linguagem natural em comandos Git seguros",
+  "type": "module",
+  "bin": {
+    "giga": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "keywords": [
+    "cli",
+    "git",
+    "nlp",
+    "ollama"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
